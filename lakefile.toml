@@ -1,0 +1,98 @@
+name = "QuarticThermalIdentification"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+requiresModuleSystem = true
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C173Proofs"
+srcDir = "proofs"
+roots = [
+  "C173ActualShortTime",
+  "C173BrownianIncrementMoments",
+  "C173BrownianInputLaw",
+  "C173CollectiveCommutator",
+  "C173Converse",
+  "C173CubicExtractor",
+  "C173DerivativeFromMoments",
+  "C173DerivativeInputs",
+  "C173DriftMoment",
+  "C173EulerProjectors",
+  "C173ExtractedMomentDeterminacy",
+  "C173FiberInvariants",
+  "C173FiniteVectorMoments",
+  "C173ForceDifference",
+  "C173ForceMoment",
+  "C173ForceProjectors",
+  "C173ForceSliceMoments",
+  "C173FrozenDriftFromFourthIncrement",
+  "C173GeneralWords",
+  "C173GibbsJointCertificate",
+  "C173GibbsMoments",
+  "C173GibbsSmallBall",
+  "C173GibbsTail",
+  "C173GroupMultipliers",
+  "C173GroupWords",
+  "C173Identification",
+  "C173InitialNoiseMoments",
+  "C173JointCertificate",
+  "C173JointWords",
+  "C173MixedTaylor",
+  "C173MomentAlgebra",
+  "C173ObservationToGibbs",
+  "C173ObservedGenerator",
+  "C173ObservedWords",
+  "C173OperatorWords",
+  "C173OrbitFiberTransport",
+  "C173PathRelabel",
+  "C173PathUniqueness",
+  "C173PathwiseDrift",
+  "C173PathwiseIntegral",
+  "C173PhysicalDerivative",
+  "C173PhysicalExtractor",
+  "C173PhysicalFrozenDrift",
+  "C173PhysicalIncrement",
+  "C173PhysicalObservation",
+  "C173PhysicalProjectors",
+  "C173PhysicalShift",
+  "C173PhysicalSolutionGraph",
+  "C173PhysicalStateMoments",
+  "C173PhysicalWords",
+  "C173PolynomialTaylor",
+  "C173QuadraticSmallBall",
+  "C173ScalarExtractor",
+  "C173SharedCalibration",
+  "C173SharedStrength",
+  "C173SmallBallDimension",
+  "C173SolutionGraph",
+  "C173StateMoment",
+  "C173StepAssembly",
+  "C173StepErrors",
+  "C173StepMoments",
+  "C173StrengthRecovery",
+  "C173TheoremOne",
+  "C173WeightedDerivative",
+  "C173WeightedGaussian",
+  "C173WeightedMixedTaylor",
+  "C173WeightedMomentInputs",
+  "C173WeightedTaylor",
+  "C173WeightedWords",
+  "C173WordRelabel"
+]
+
+[[lean_lib]]
+name = "C173PalomarModel"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

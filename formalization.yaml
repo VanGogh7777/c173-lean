@@ -1,0 +1,46 @@
+version: v0.1
+project:
+  name: Complete-law identification of a quartic thermal network
+  description: Exact identification of a finite quartic diffusion from the stationary law of its unweighted scalar readout on any interval of positive length.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+classification:
+  arxiv:
+  - math.PR
+  msc2020:
+  - 60H10
+  - 62M05
+sources:
+- title: Exact identification and weak-nonlinearity limits of a thermal network coordinate
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: C173 post-critic final, 6 November 2026, Section 3, Theorem 1, with the model in Eqs. (1)–(3).
+  note: Included adopted manuscript, paper/c173_manuscript.pdf.
+status:
+  scope: Both directions of Theorem 1 for existing stationary Gibbs-started realizations, including repeated quartic strengths and symmetric indefinite quadratic matrices.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, Lake Comparator and NanoDa
+    prompting_notes: AI systems assisted manuscript development and authored Lean proofs under human direction.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization as VanGogh7777.
+fidelity:
+  divergences: Law equality is stated through all finite-dimensional distributions. Realizations provide a continuous adapted solution and the standard independent Gibbs initial draw and full Brownian driver. Temperature is recovered by an exact generator commutator.
+review:
+  status: agent-reviewed
+  notes: An independent source-fidelity review checked the printed model, the observation-to-identification map and the converse across distinct realizations.
+alignment:
+  statements:
+  - source: C173 post-critic final, Section 3, Theorem 1.
+    lean: C173.Palomar.complete_law_identification
+    module: Solution
+    status: proved
