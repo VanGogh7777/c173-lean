@@ -1,0 +1,7 @@
+C173 / MX010-05 — selected fixed-window Theorems 4–6
+
+The AbPh-owned Lean contributions, included manuscript PDF and dated native verification note are released under Apache License 2.0 by the author’s standing instruction. The manuscript is credited to Mark Gladden; AI contributions are disclosed in the manuscript and proof sources. Lean proofs in this continuation are AI-generated or AI-assisted.
+
+Mathlib and Tau Ceti dependencies retain their original copyright notices, attribution and license terms. Preserved upstream source headers must remain intact. Rebuilt upstream dependencies receive no new scientific-authorship or module credit.
+
+Retained research/review source records are private verification context. The public contribution is the exact selected proof/manuscript/note assembly handed to AOS, with its release-specific source and credit manifest.

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C173.Hierarchy.native_regular_hierarchy_theorem4_joint",
+    "C173.RookPath.actual_rook_shrikhande_theorem5",
+    "C173.StaticEq30.actual_static_density_eq30",
+    "C173.StaticEq30.actual_static_hellinger_profile_limit",
+    "C173.StaticEq30.actual_static_unit_profile",
+    "C173.StaticEq30.actual_static_unit_hellinger_eq30",
+    "C173.Call47.nativeProfile_actual_theorem6"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
