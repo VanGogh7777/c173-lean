@@ -8,6 +8,10 @@ project:
     The explicit Rook and Shrikhande pair has a positive fourth-coefficient
     separation and a positive Hilbert residual after profiling all three
     physical nuisance parameters on a sufficiently small fixed search box.
+    For the stationary scalar Gibbs marginals, the formalization gives a fourth-order
+    Hermite expansion of the density difference relative to the common harmonic law
+    and the exact limit of their unhalved squared Hellinger integral divided by the
+    eighth power of the coupling.
   authors: [Mark Gladden]
   responsible_maintainers:
   - name: Mark Gladden
