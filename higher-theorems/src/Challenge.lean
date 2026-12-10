@@ -828,10 +828,10 @@ variable {Ω Ω' X X' : Type} [MeasurableSpace Ω] [MeasurableSpace Ω']
   [MeasurableSpace X] [MeasurableSpace X'] {P : Measure Ω} {P' : Measure Ω'}
   {M : Measure X} {M' : Measure X'} [IsProbabilityMeasure P] [IsProbabilityMeasure P']
   [IsProbabilityMeasure M] [IsProbabilityMeasure M']
-/-- On the original common observed harmonic law, conditioning the centered
-fourth path contrast on the initial scalar observation yields the actual static
-Hermite coefficient. The same coefficient gives the exact positive fixed-window
-Hellinger limit. -/
+/-- Let `q` be the full centered fourth path coefficient on the common observed harmonic law `Q`.
+The unhalved squared Hellinger integral for the fixed-window path laws, divided by the eighth power of coupling `u`,
+tends to the positive limit `‖q‖² / 4`. Conditioning `q` on the initial scalar observation gives the scaled static
+Hermite coefficient. Its `L²(Q)` norm lower-bounds the full path coefficient's `L²(Q)` norm. -/
 theorem actual_rook_shrikhande_theorem5 {α κ T : ℝ}
     (hα : 0 < α) (hκ : 0 < κ) (hT : 0 < T)
     (R : GibbsQuarticPath P (pairStiffness .rook α κ) 0 0 T)
